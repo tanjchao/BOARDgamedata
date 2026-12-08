@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="2026 桌遊年度回顧。每月趨勢、遊戲排行、遊玩人數、新遊戲初體驗與《詩情畫意》試玩紀錄。">
+<meta name="theme-color" content="#f7f3e8">
+<title>2026 桌遊回顧｜BOARDgamedata</title>
+<style>
+:root{color-scheme:light;--paper:#f7f3e8;--white:#fffcf5;--ink:#173530;--green:#285b4d;--muted:#4d6258;--orange:#a74326;--orange-light:#f3ddce;--mint:#e5ede0;--border:#d6dbcb;--serif:"Noto Serif CJK TC","Songti TC","PMingLiU",serif;--sans:system-ui,"Noto Sans CJK TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:2rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans)}
+a{color:inherit;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:2px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.22}
+h1,h2{font-family:var(--serif);font-weight:800}
+h2{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.045em}
+h3{font-size:1.2rem}
+.wrap{max-width:1160px;margin:auto;padding-inline:clamp(18px,4.5vw,42px)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1.25rem;min-height:68px;border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:.6rem;font-size:.81rem;font-weight:800;text-decoration:none;white-space:nowrap;letter-spacing:.035em}
+.brand-mark{display:grid;place-items:center;width:23px;height:23px;background:var(--green);color:white;border-radius:6px;font-size:.78rem}
+nav{display:flex;gap:clamp(.6rem,2.5vw,1.65rem);align-items:center;font-size:.85rem;font-weight:650}
+nav a{text-decoration:none;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+.hero{position:relative;display:grid;grid-template-columns:1.07fr .93fr;align-items:center;min-height:415px;padding:clamp(30px,5.4vw,70px) clamp(24px,5.2vw,68px);border-radius:22px;background:#193b34;color:#f9f1df;overflow:hidden;isolation:isolate;margin-top:28px}
+.hero-copy{position:relative;z-index:1}
+.kicker{font-size:.78rem;letter-spacing:.13em;color:var(--orange);font-weight:800}
+.hero .kicker{color:#d4e2c3}
+h1{font-size:clamp(3.6rem,8.15vw,7.25rem);letter-spacing:-.085em;line-height:1.02;margin:.36em 0 .25em}
+h1 span{display:block;font-family:Georgia,var(--serif);font-weight:500;font-size:.78em;letter-spacing:-.055em;color:#f1c185}
+.hero p{color:#e3e9d5;max-width:30rem;font-size:clamp(.94rem,1.5vw,1.08rem)}
+.art{position:relative;height:310px;min-width:0;pointer-events:none}
+.orbit{position:absolute;left:50%;top:49%;width:84%;aspect-ratio:1;border:1px solid #e8f4ce24;border-radius:50%;transform:translate(-50%,-50%)}
+.orbit::after,.orbit::before{content:"";position:absolute;inset:12%;border:1px solid #e8f4ce26;border-radius:50%}
+.orbit::after{inset:25%}
+.playcard{position:absolute;display:grid;place-items:center;width:43%;aspect-ratio:.72;border-radius:12px;box-shadow:0 20px 37px #06191175,inset 0 0 0 1px #fff7d477;font-family:var(--serif);font-size:clamp(2.5rem,6vw,5.2rem);line-height:1}
+.playcard::before{content:"";position:absolute;inset:9px;border:1px solid currentColor;border-radius:8px;opacity:.35}
+.card-one{left:12%;top:18%;background:#b54e34;color:#fff1d9;transform:rotate(-18deg)}
+.card-two{left:48%;top:11%;background:#eac183;color:#2a473d;transform:rotate(13deg)}
+.die{position:absolute;left:52%;top:59%;width:23%;aspect-ratio:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);align-items:center;justify-items:center;padding:4%;background:#e0e8ce;border-radius:19%;transform:rotate(-12deg);box-shadow:0 15px 24px #10291883}
+.die i{width:59%;aspect-ratio:1;border-radius:100%;background:#2c5b49}
+.die i:nth-child(2){grid-column:3}.die i:nth-child(3){grid-area:2/2}.die i:nth-child(4){grid-area:3/1}.die i:nth-child(5){grid-area:3/3}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:14px}
+.metric{background:var(--mint);border-radius:12px;padding:17px clamp(13px,3vw,27px);display:flex;flex-direction:column}
+.metric strong{font:700 clamp(2.2rem,6vw,3.75rem)/1.06 Georgia,serif;font-variant-numeric:lining-nums}
+.metric span{color:var(--muted);font-size:.84rem;margin-top:4px}
+section{margin-top:clamp(54px,8vw,98px);scroll-margin-top:12px}
+.section-head h2{margin:.24em 0}
+.section-head p:not(.kicker){color:var(--muted);max-width:66ch}
+.panel{background:var(--white);border:1px solid var(--border);border-radius:17px;padding:clamp(16px,3.1vw,30px)}
+.month-panel{margin-top:20px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:.65rem;flex-wrap:wrap}
+.toolbar .unit,.caption{color:var(--muted);font-size:.86rem}
+.control{display:inline-flex;align-items:center;justify-content:center;border:1px solid #abb9a9;border-radius:8px;padding:.35rem .65rem;background:var(--white);font-size:.86rem;white-space:nowrap}
+.control[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+.month-chart{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(3px,1vw,12px);margin:14px 0 10px}
+.month{appearance:none;border:0;background:transparent;padding:0;min-width:0;border-radius:6px;display:grid;grid-template-rows:180px auto;font-size:.76rem;font-weight:650}
+.month:hover,.month[aria-pressed=true]{background:var(--mint)}
+.month-area{display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid #9baa9d;background:repeating-linear-gradient(to top,transparent 0 43px,#e3e9dd 44px 45px)}
+.month-bar{display:block;width:65%;min-width:9px;height:var(--height);background:var(--green);border-radius:5px 5px 0 0;position:relative}
+.month-bar b{position:absolute;bottom:100%;padding-bottom:3px;left:50%;transform:translateX(-50%);font-size:clamp(.66rem,2.1vw,.83rem);font-variant-numeric:tabular-nums}
+.month.peak .month-bar{background:var(--orange)}
+.month.partial .month-bar{background:repeating-linear-gradient(135deg,#a76432 0 3px,#f1d7a9 3px 6px)}
+.month-name{white-space:nowrap;padding-top:5px}
+.insight{border-left:3px solid var(--orange);padding-left:14px;margin-top:17px}
+.charts,.stories{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;margin-top:22px}
+.charts .panel h3{margin-bottom:.35rem}
+.data-list{list-style:none;padding:0;margin:13px 0 0}
+.rank-row,.player-row{display:grid;align-items:center;gap:10px;border-top:1px solid #e4e8dd;padding:7px 0;font-size:.9rem}
+.rank-row{grid-template-columns:1.7rem minmax(6.1rem,1.6fr) minmax(25px,1.6fr) 1.75rem}
+.player-row{grid-template-columns:2.3rem 1fr 2rem 3rem}
+.rank-pos,.player-row small,.number{text-align:right;font-variant-numeric:tabular-nums}
+.rank-pos,.player-row small{font-size:.75rem;color:var(--muted)}
+.track{height:7px;background:#e7ebdf;border-radius:99px}
+.track i{display:block;width:var(--width);height:100%;border-radius:inherit;background:#4b7464}
+.rank-row:first-child .track i{background:var(--orange)}
+.player-row.most .track i{background:var(--orange)}
+.panel .caption{margin-top:11px}
+.quote{margin-top:14px;background:#e8eee1;border-radius:14px;padding:clamp(15px,3.5vw,25px)}
+.quote p{margin:.35rem 0}
+.source{color:#305d4e;font-size:.82rem;white-space:nowrap;font-weight:650;display:inline-block}
+.catalog{margin-top:14px}
+details summary{cursor:pointer;font-weight:750}
+details[open] summary{margin-bottom:10px}
+.search-row{display:flex;gap:.7rem;align-items:end;flex-wrap:wrap;margin:.6rem 0}
+.search-row label{font-size:.84rem;font-weight:650;display:flex;flex-direction:column;gap:.25rem}
+.search-row input,.search-row select{min-height:38px;border:1px solid #abb9a9;border-radius:8px;background:var(--white);padding:.25rem .55rem;max-width:100%}
+.search-row input{width:min(345px,75vw)}
+.catalog-results{columns:3;column-gap:22px;list-style:none;margin:.35rem 0 0;padding:0}
+.catalog-results li,.first-list li{break-inside:avoid;display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--border);padding:.28rem 0;font-size:.87rem}
+.first-bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;text-align:center;margin:8px 0 0}
+.first-bars div{display:grid;background:var(--mint);padding:.35rem 0;border-radius:5px}
+.first-bars div:last-child{background:var(--orange-light)}
+.first-bars span{font-size:.7rem;white-space:nowrap;color:var(--muted)}
+.first-list{columns:3;list-style:none;padding:0;margin:12px 0 0}
+.first-list a{white-space:normal}
+.stories{grid-template-columns:repeat(2,1fr)}
+.story h3{margin:.3rem 0 .5rem}
+.story p{margin-bottom:.5rem;color:#345047}
+.story{border-top:3px solid #87a392}
+.poetry{background:#e5ece0;border-radius:20px;padding:clamp(20px,5vw,54px)}
+.poetry-summary{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}
+.poetry-summary div{background:var(--white);border-radius:10px;padding:10px 14px}
+.poetry-summary strong{display:block;font:700 clamp(1.35rem,3.5vw,2.2rem)/1.25 var(--serif)}
+.poetry-summary span{font-size:.82rem;color:var(--muted)}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{display:grid;grid-template-columns:138px 1fr;gap:14px;border-top:1px solid #bacab9;padding:14px 0}
+.timeline h3{margin-bottom:.3rem}
+.timeline p{margin-bottom:.26rem}
+.audit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+.audit-grid h3{margin-bottom:.45rem}
+.audit-grid p+p{margin-top:.55rem}
+footer{margin-top:70px;padding:23px 0 32px;border-top:1px solid var(--border);font-size:.86rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;justify-content:space-between}
+[hidden]{display:none!important}
+@media(max-width:730px){
+  header .wrap{padding-block:10px;flex-wrap:wrap;gap:.35rem}
+  nav{gap:.35rem .85rem;flex-wrap:wrap}
+  .hero{min-height:330px;padding-block:30px;grid-template-columns:1fr .56fr}
+  .art{height:auto;aspect-ratio:.76;transform:scale(1.2);transform-origin:center right}
+  .hero p{font-size:.88rem}
+  .charts{grid-template-columns:1fr}
+  .catalog-results,.first-list{columns:2}
+}
+@media(max-width:485px){
+  .hero{grid-template-columns:1fr;min-height:300px}
+  .hero-copy{max-width:92%}
+  .art{position:absolute;width:34%;right:4%;top:0;transform:none}
+  .hero h1{font-size:clamp(2.9rem,13vw,3.45rem)}
+  .hero p{max-width:19rem}
+  .playcard{border-radius:8px;font-size:2.7rem}
+  .playcard::before{inset:5px;border-radius:5px}
+  .metrics{gap:5px}
+  .metric{padding:11px 7px}
+  .metric span{font-size:.68rem}
+  .metric strong{font-size:2.12rem}
+  .month-chart{gap:3px}
+  .month{grid-template-rows:148px auto;font-size:.65rem}
+  .month-panel{padding-inline:9px}
+  .month-panel .toolbar,.month-panel .caption,.month-panel .insight{margin-inline:5px}
+  .stories,.audit-grid{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:3px}
+  .catalog-results,.first-list{columns:1}
+  .first-bars span{font-size:.61rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">●</span> BOARDgamedata</a>
+  <nav aria-label="回顧導覽"><a href="#trend">每月趨勢</a><a href="#popularity">遊戲排行</a><a href="#first-plays">新遊戲</a><a href="#design">自創試玩</a><a href="#methods">資料查核</a></nav>
+</div></header>
+<main id="top" class="wrap">
+  <div class="hero">
+    <div class="hero-copy">
+      <p class="kicker">年度遊玩紀錄</p>
+      <h1><span>2026</span>桌遊回顧</h1>
+      <p><time datetime="2026-01-01">1 月 1 日</time>至<time datetime="2026-12-03"> 12 月 3 日</time>。從猜一首歌，到把一整句詩畫上桌。</p>
+    </div>
+    <div class="art" aria-hidden="true"><div class="orbit"></div><div class="playcard card-one">♪</div><div class="playcard card-two">詩</div><div class="die"><i></i><i></i><i></i><i></i><i></i></div></div>
+  </div>
+  <div class="metrics">
+    <div class="metric"><strong>482</strong><span>原始紀錄筆數</span></div>
+    <div class="metric"><strong>186</strong><span>不同原始名稱</span></div>
+    <div class="metric"><strong>199</strong><span>有紀錄的日期</span></div>
+  </div>
+
+  <section id="trend" aria-labelledby="trend-heading">
+    <div class="section-head"><p class="kicker">每月遊玩趨勢</p><h2 id="trend-heading">五月最熱鬧</h2><p>5 月 75 筆居首，6 月 63 筆緊接在後。點月份可查看當月筆數和人氣榜，並同步篩選遊戲清單。</p></div>
+    <figure class="panel month-panel">
+      <div class="toolbar"><span class="unit">原始紀錄／筆</span><div data-js hidden><label for="month-select" class="unit">篩選月份</label> <select class="control" id="month-select"><option value="0">全年截至 12/03</option><option value="1">1 月</option><option value="2">2 月</option><option value="3">3 月</option><option value="4">4 月</option><option value="5">5 月</option><option value="6">6 月</option><option value="7">7 月</option><option value="8">8 月</option><option value="9">9 月</option><option value="10">10 月</option><option value="11">11 月</option><option value="12">12 月（截至 3 日）</option></select></div></div>
+      <div class="month-chart"><button class="month " aria-label="1 月，32 筆" aria-pressed="false" value="1" type="button"><span class="month-area"><span class="month-bar" style="--height:34.78%"><b>32</b></span></span><span class="month-name">1月</span></button><button class="month " aria-label="2 月，47 筆" aria-pressed="false" value="2" type="button"><span class="month-area"><span class="month-bar" style="--height:51.09%"><b>47</b></span></span><span class="month-name">2月</span></button><button class="month " aria-label="3 月，54 筆" aria-pressed="false" value="3" type="button"><span class="month-area"><span class="month-bar" style="--height:58.70%"><b>54</b></span></span><span class="month-name">3月</span></button><button class="month " aria-label="4 月，53 筆" aria-pressed="false" value="4" type="button"><span class="month-area"><span class="month-bar" style="--height:57.61%"><b>53</b></span></span><span class="month-name">4月</span></button><button class="month peak" aria-label="5 月，75 筆" aria-pressed="false" value="5" type="button"><span class="month-area"><span class="month-bar" style="--height:81.52%"><b>75</b></span></span><span class="month-name">5月</span></button><button class="month " aria-label="6 月，63 筆" aria-pressed="false" value="6" type="button"><span class="month-area"><span class="month-bar" style="--height:68.48%"><b>63</b></span></span><span class="month-name">6月</span></button><button class="month " aria-label="7 月，39 筆" aria-pressed="false" value="7" type="button"><span class="month-area"><span class="month-bar" style="--height:42.39%"><b>39</b></span></span><span class="month-name">7月</span></button><button class="month " aria-label="8 月，34 筆" aria-pressed="false" value="8" type="button"><span class="month-area"><span class="month-bar" style="--height:36.96%"><b>34</b></span></span><span class="month-name">8月</span></button><button class="month " aria-label="9 月，54 筆" aria-pressed="false" value="9" type="button"><span class="month-area"><span class="month-bar" style="--height:58.70%"><b>54</b></span></span><span class="month-name">9月</span></button><button class="month " aria-label="10 月，14 筆" aria-pressed="false" value="10" type="button"><span class="month-area"><span class="month-bar" style="--height:15.22%"><b>14</b></span></span><span class="month-name">10月</span></button><button class="month " aria-label="11 月，10 筆" aria-pressed="false" value="11" type="button"><span class="month-area"><span class="month-bar" style="--height:10.87%"><b>10</b></span></span><span class="month-name">11月</span></button><button class="month partial" aria-label="12 月，7 筆，截至 3 日" aria-pressed="false" value="12" type="button"><span class="month-area"><span class="month-bar" style="--height:7.61%"><b>7</b></span></span><span class="month-name">12月*</span></button></div>
+      <figcaption class="caption">斜線柱為 12 月部分月份，僅統計至 12 月 3 日。10 月有 14 筆，11 月有 10 筆。</figcaption>
+      <div class="insight" id="month-insight" role="status" aria-live="polite">全年截至 12/03，共 482 筆紀錄。12 月的 7 筆集中在 2 日和 3 日。</div>
+    </figure>
+  </section>
+
+  <section id="popularity" aria-labelledby="popularity-heading">
+    <div class="section-head"><p class="kicker">熱門遊戲與開桌人數</p><h2 id="popularity-heading">猜歌第一，四人最常見</h2><p>《金曲猜歌王》37 筆居首，自創《詩情畫意》以 25 筆排第二。四人名單 135 筆，占 28.0%。2 至 4 人名單合計 320 筆，占 66.4%。</p></div>
+    <div class="charts">
+      <figure class="panel"><h3 id="rank-heading">全年熱門遊戲</h3><figcaption class="caption" id="rank-caption">依原始紀錄筆數排序，同筆數並列。顯示前十名，含並列。</figcaption><ol class="data-list" id="ranking" aria-labelledby="rank-heading"><li class="rank-row"><span class="rank-pos">1</span><span>金曲猜歌王</span><div class="track" aria-hidden="true"><i style="--width:100.00%"></i></div><b class="number">37</b></li><li class="rank-row"><span class="rank-pos">2</span><span>詩情畫意</span><div class="track" aria-hidden="true"><i style="--width:67.57%"></i></div><b class="number">25</b></li><li class="rank-row"><span class="rank-pos">3</span><span>叛逆公主</span><div class="track" aria-hidden="true"><i style="--width:40.54%"></i></div><b class="number">15</b></li><li class="rank-row"><span class="rank-pos">4</span><span>MAKE10</span><div class="track" aria-hidden="true"><i style="--width:32.43%"></i></div><b class="number">12</b></li><li class="rank-row"><span class="rank-pos">4</span><span>街角特務</span><div class="track" aria-hidden="true"><i style="--width:32.43%"></i></div><b class="number">12</b></li><li class="rank-row"><span class="rank-pos">6</span><span>王冠之心</span><div class="track" aria-hidden="true"><i style="--width:27.03%"></i></div><b class="number">10</b></li><li class="rank-row"><span class="rank-pos">7</span><span>骰子街</span><div class="track" aria-hidden="true"><i style="--width:21.62%"></i></div><b class="number">8</b></li><li class="rank-row"><span class="rank-pos">7</span><span>FLIP7</span><div class="track" aria-hidden="true"><i style="--width:21.62%"></i></div><b class="number">8</b></li><li class="rank-row"><span class="rank-pos">7</span><span>城堡連擊</span><div class="track" aria-hidden="true"><i style="--width:21.62%"></i></div><b class="number">8</b></li><li class="rank-row"><span class="rank-pos">7</span><span>奧秘小隊</span><div class="track" aria-hidden="true"><i style="--width:21.62%"></i></div><b class="number">8</b></li><li class="rank-row"><span class="rank-pos">7</span><span>王城鑄骰</span><div class="track" aria-hidden="true"><i style="--width:21.62%"></i></div><b class="number">8</b></li></ol></figure>
+      <figure class="panel"><h3>每筆名單人數</h3><figcaption class="caption">全年統計。以 <code>players</code> 項目數計算；群體代稱、AI、觀戰或中途換人都可能使實際上桌人數不同。</figcaption><ul class="data-list"><li class="player-row "><span>1 人</span><div class="track" aria-hidden="true"><i style="--width:12.59%"></i></div><b class="number">17</b><small>3.5%</small></li><li class="player-row "><span>2 人</span><div class="track" aria-hidden="true"><i style="--width:77.04%"></i></div><b class="number">104</b><small>21.6%</small></li><li class="player-row "><span>3 人</span><div class="track" aria-hidden="true"><i style="--width:60.00%"></i></div><b class="number">81</b><small>16.8%</small></li><li class="player-row most"><span>4 人</span><div class="track" aria-hidden="true"><i style="--width:100.00%"></i></div><b class="number">135</b><small>28.0%</small></li><li class="player-row "><span>5 人</span><div class="track" aria-hidden="true"><i style="--width:39.26%"></i></div><b class="number">53</b><small>11.0%</small></li><li class="player-row "><span>6 人</span><div class="track" aria-hidden="true"><i style="--width:50.37%"></i></div><b class="number">68</b><small>14.1%</small></li><li class="player-row "><span>7 人</span><div class="track" aria-hidden="true"><i style="--width:11.11%"></i></div><b class="number">15</b><small>3.1%</small></li><li class="player-row "><span>8 人</span><div class="track" aria-hidden="true"><i style="--width:6.67%"></i></div><b class="number">9</b><small>1.9%</small></li></ul><p class="caption">5/11《FLIP7》從 3 人玩到 7 人。<a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9099">紀錄 #2280</a></p></figure>
+    </div>
+    <div class="quote"><h3>三局猜歌，兩次換隊</h3><p>2 月 18 日，《金曲猜歌王》先是單挑兩人，再變成一對三，最後組成二對二，靠一張之差分勝負。這天的一筆心得記了三場。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5259">紀錄 #952</a></div>
+    <details class="panel catalog" id="catalog"><summary>查看全部原始遊戲名稱</summary><div class="search-row" data-js hidden><label for="game-query">搜尋遊戲名稱<input id="game-query" type="search" placeholder="例如：詩情畫意"></label></div><p class="caption" id="games-status" role="status" aria-live="polite">全年截至 12/03，共 186 個名稱。</p><ul class="catalog-results" id="games"><li data-months="3,11,2,1,8,2,5,1,2,1,1,0"><span>金曲猜歌王</span><b>37</b></li><li data-months="0,0,0,0,0,0,0,9,10,4,1,1"><span>詩情畫意</span><b>25</b></li><li data-months="5,1,0,6,0,1,1,0,0,0,1,0"><span>叛逆公主</span><b>15</b></li><li data-months="0,2,1,0,0,5,1,2,0,0,1,0"><span>MAKE10</span><b>12</b></li><li data-months="0,0,0,0,0,6,0,1,2,1,2,0"><span>街角特務</span><b>12</b></li><li data-months="0,0,0,0,9,1,0,0,0,0,0,0"><span>王冠之心</span><b>10</b></li><li data-months="2,5,0,1,0,0,0,0,0,0,0,0"><span>骰子街</span><b>8</b></li><li data-months="0,1,0,1,3,1,0,0,2,0,0,0"><span>FLIP7</span><b>8</b></li><li data-months="0,0,1,0,2,3,1,1,0,0,0,0"><span>城堡連擊</span><b>8</b></li><li data-months="0,0,0,0,0,0,0,4,1,2,1,0"><span>奧秘小隊</span><b>8</b></li><li data-months="0,0,0,0,0,0,0,0,6,2,0,0"><span>王城鑄骰</span><b>8</b></li><li data-months="0,0,0,5,0,0,0,0,0,1,0,1"><span>極簡三國</span><b>7</b></li><li data-months="0,0,2,3,1,0,0,0,0,0,0,0"><span>埃及考古新旅程</span><b>6</b></li><li data-months="0,0,0,2,4,0,0,0,0,0,0,0"><span>斑點狗</span><b>6</b></li><li data-months="0,0,0,0,5,1,0,0,0,0,0,0"><span>阿納克探險隊擴充</span><b>6</b></li><li data-months="0,0,0,0,0,2,1,0,3,0,0,0"><span>王冠之心精靈王國</span><b>6</b></li><li data-months="0,0,0,0,0,2,2,0,1,0,1,0"><span>鰻載而歸</span><b>6</b></li><li data-months="3,1,0,0,1,0,0,0,0,0,0,0"><span>遊惡園</span><b>5</b></li><li data-months="2,0,0,1,0,1,0,0,0,1,0,0"><span>摺紙海洋</span><b>5</b></li><li data-months="1,0,3,1,0,0,0,0,0,0,0,0"><span>漫威宇宙大亂鬥</span><b>5</b></li><li data-months="1,1,1,0,2,0,0,0,0,0,0,0"><span>紙牌幫</span><b>5</b></li><li data-months="0,0,4,0,0,1,0,0,0,0,0,0"><span>惡魔賭徒</span><b>5</b></li><li data-months="0,0,0,0,0,0,0,4,1,0,0,0"><span>橫豎</span><b>5</b></li><li data-months="2,0,0,2,0,0,0,0,0,0,0,0"><span>維京怒火</span><b>4</b></li><li data-months="0,2,0,0,0,1,0,0,0,0,1,0"><span>三國殺領土爭奪</span><b>4</b></li><li data-months="0,0,3,1,0,0,0,0,0,0,0,0"><span>武動江湖</span><b>4</b></li><li data-months="0,0,2,0,1,0,1,0,0,0,0,0"><span>鏈趣猜猜樂食物篇</span><b>4</b></li><li data-months="0,0,0,4,0,0,0,0,0,0,0,0"><span>香蕉保衛戰</span><b>4</b></li><li data-months="0,0,0,0,0,3,1,0,0,0,0,0"><span>雙打鬥士</span><b>4</b></li><li data-months="0,0,0,0,0,2,2,0,0,0,0,0"><span>諸神競技場</span><b>4</b></li><li data-months="0,0,0,0,0,0,0,4,0,0,0,0"><span>塗鴉神諭</span><b>4</b></li><li data-months="0,2,0,0,1,0,0,0,0,0,0,0"><span>壓垮駱駝</span><b>3</b></li><li data-months="0,2,0,0,0,0,1,0,0,0,0,0"><span>馬戲團</span><b>3</b></li><li data-months="0,2,0,0,1,0,0,0,0,0,0,0"><span>法蘭克動物園</span><b>3</b></li><li data-months="0,2,0,0,1,0,0,0,0,0,0,0"><span>火柴會說話</span><b>3</b></li><li data-months="0,1,2,0,0,0,0,0,0,0,0,0"><span>太公望</span><b>3</b></li><li data-months="0,0,3,0,0,0,0,0,0,0,0,0"><span>淺灘魚悔</span><b>3</b></li><li data-months="0,0,3,0,0,0,0,0,0,0,0,0"><span>DICE OF FURY骰子怒火</span><b>3</b></li><li data-months="0,0,1,0,0,0,1,0,1,0,0,0"><span>爆炸貓狂歡派對</span><b>3</b></li><li data-months="0,0,1,0,0,2,0,0,0,0,0,0"><span>五塔疊疊樂</span><b>3</b></li><li data-months="0,0,1,1,0,0,1,0,0,0,0,0"><span>鏈趣猜猜樂旅行篇</span><b>3</b></li><li data-months="0,0,0,3,0,0,0,0,0,0,0,0"><span>東京之王對決</span><b>3</b></li><li data-months="0,0,0,2,1,0,0,0,0,0,0,0"><span>冠軍挑戰賽沙灘盃</span><b>3</b></li><li data-months="0,0,0,2,1,0,0,0,0,0,0,0"><span>炸彈剋星Q</span><b>3</b></li><li data-months="0,0,0,0,1,1,1,0,0,0,0,0"><span>地精時代</span><b>3</b></li><li data-months="0,0,0,0,0,3,0,0,0,0,0,0"><span>膽小勿入</span><b>3</b></li><li data-months="0,0,0,0,0,0,2,1,0,0,0,0"><span>夢幻11人</span><b>3</b></li><li data-months="1,0,0,0,0,0,0,0,1,0,0,0"><span>追隨達爾文</span><b>2</b></li><li data-months="0,2,0,0,0,0,0,0,0,0,0,0"><span>狂飆單車牌</span><b>2</b></li><li data-months="0,2,0,0,0,0,0,0,0,0,0,0"><span>拾貓鍋</span><b>2</b></li><li data-months="0,1,0,0,0,0,0,1,0,0,0,0"><span>給我100分</span><b>2</b></li><li data-months="0,1,0,0,1,0,0,0,0,0,0,0"><span>字母風火輪</span><b>2</b></li><li data-months="0,0,2,0,0,0,0,0,0,0,0,0"><span>大殺四方</span><b>2</b></li><li data-months="0,0,2,0,0,0,0,0,0,0,0,0"><span>COSMIC COWS</span><b>2</b></li><li data-months="0,0,2,0,0,0,0,0,0,0,0,0"><span>奧林匹斯英雄傳</span><b>2</b></li><li data-months="0,0,1,1,0,0,0,0,0,0,0,0"><span>咻咻蹦蹦新版</span><b>2</b></li><li data-months="0,0,2,0,0,0,0,0,0,0,0,0"><span>靈激一凍</span><b>2</b></li><li data-months="0,0,1,0,0,0,1,0,0,0,0,0"><span>估估劃劃旅行版</span><b>2</b></li><li data-months="0,0,2,0,0,0,0,0,0,0,0,0"><span>未知行星</span><b>2</b></li><li data-months="0,0,2,0,0,0,0,0,0,0,0,0"><span>變形金剛</span><b>2</b></li><li data-months="0,0,0,1,0,0,1,0,0,0,0,0"><span>腦洞量表</span><b>2</b></li><li data-months="0,0,0,1,0,0,1,0,0,0,0,0"><span>怪獸島之王</span><b>2</b></li><li data-months="0,0,0,1,0,1,0,0,0,0,0,0"><span>議起上奏</span><b>2</b></li><li data-months="0,0,0,1,1,0,0,0,0,0,0,0"><span>大搜查12超自然冒險</span><b>2</b></li><li data-months="0,0,0,2,0,0,0,0,0,0,0,0"><span>群星21</span><b>2</b></li><li data-months="0,0,0,2,0,0,0,0,0,0,0,0"><span>皮納塔派對</span><b>2</b></li><li data-months="0,0,0,0,2,0,0,0,0,0,0,0"><span>大公爵</span><b>2</b></li><li data-months="0,0,0,0,2,0,0,0,0,0,0,0"><span>海上叛變</span><b>2</b></li><li data-months="0,0,0,0,2,0,0,0,0,0,0,0"><span>海盜KORSAR</span><b>2</b></li><li data-months="0,0,0,0,2,0,0,0,0,0,0,0"><span>房地產拍賣</span><b>2</b></li><li data-months="0,0,0,0,2,0,0,0,0,0,0,0"><span>那那</span><b>2</b></li><li data-months="0,0,0,0,2,0,0,0,0,0,0,0"><span>奪狗冏事</span><b>2</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,1,0"><span>飢餓猴</span><b>2</b></li><li data-months="0,0,0,0,1,0,0,0,1,0,0,0"><span>陸海空小動物大作戰</span><b>2</b></li><li data-months="0,0,0,0,1,0,1,0,0,0,0,0"><span>得寸進尺</span><b>2</b></li><li data-months="0,0,0,0,2,0,0,0,0,0,0,0"><span>情書無限手套</span><b>2</b></li><li data-months="0,0,0,0,2,0,0,0,0,0,0,0"><span>阿納克領袖擴充</span><b>2</b></li><li data-months="0,0,0,0,0,1,0,1,0,0,0,0"><span>火熱連勝</span><b>2</b></li><li data-months="0,0,0,0,0,2,0,0,0,0,0,0"><span>玩具戰爭</span><b>2</b></li><li data-months="0,0,0,0,0,2,0,0,0,0,0,0"><span>狼人真言</span><b>2</b></li><li data-months="0,0,0,0,0,2,0,0,0,0,0,0"><span>自然之令</span><b>2</b></li><li data-months="0,0,0,0,0,1,1,0,0,0,0,0"><span>駱駝大賽</span><b>2</b></li><li data-months="0,0,0,0,0,1,1,0,0,0,0,0"><span>駱駝大賽2020新版</span><b>2</b></li><li data-months="0,0,0,0,0,1,1,0,0,0,0,0"><span>熱果朝天</span><b>2</b></li><li data-months="0,0,0,0,0,1,0,1,0,0,0,0"><span>HERE TO SLAY-在這裡殺戮</span><b>2</b></li><li data-months="0,0,0,0,0,0,2,0,0,0,0,0"><span>殭屍逃亡RUN FIGHT OR DIE</span><b>2</b></li><li data-months="0,0,0,0,0,0,1,1,0,0,0,0"><span>郎中闖江湖</span><b>2</b></li><li data-months="0,0,0,0,0,0,1,0,0,0,0,1"><span>暗影特工</span><b>2</b></li><li data-months="0,0,0,0,0,0,0,1,1,0,0,0"><span>歡迎回到地下城</span><b>2</b></li><li data-months="0,0,0,0,0,0,0,0,2,0,0,0"><span>十分機靈</span><b>2</b></li><li data-months="0,0,0,0,0,0,0,0,2,0,0,0"><span>史蒂芬殭屍骰</span><b>2</b></li><li data-months="0,0,0,0,0,0,0,0,2,0,0,0"><span>築夢頌 對決</span><b>2</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>怕怕呦</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>火鍋大富翁</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>自然和諧</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>七大奇蹟對決</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>七大奇蹟對決帕特農擴充</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>生態公園</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>這款桌遊THE GAME</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>AI科技大富翁</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>驚爆倫敦秘密任務</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>奇妙藏館</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>金金樂盜</span><b>1</b></li><li data-months="1,0,0,0,0,0,0,0,0,0,0,0"><span>大搜查3秘密冒險</span><b>1</b></li><li data-months="0,1,0,0,0,0,0,0,0,0,0,0"><span>亡者神抽</span><b>1</b></li><li data-months="0,1,0,0,0,0,0,0,0,0,0,0"><span>大家來找碴</span><b>1</b></li><li data-months="0,1,0,0,0,0,0,0,0,0,0,0"><span>滿腦子番茄</span><b>1</b></li><li data-months="0,1,0,0,0,0,0,0,0,0,0,0"><span>我先走啦</span><b>1</b></li><li data-months="0,1,0,0,0,0,0,0,0,0,0,0"><span>鴨飛狗跳</span><b>1</b></li><li data-months="0,1,0,0,0,0,0,0,0,0,0,0"><span>神來一筆</span><b>1</b></li><li data-months="0,1,0,0,0,0,0,0,0,0,0,0"><span>拉斯維加斯豪華版</span><b>1</b></li><li data-months="0,1,0,0,0,0,0,0,0,0,0,0"><span>掌中回憶</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>神探瞎了狗</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>天生絕配</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>嘎嘎作響</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>惡魔島2</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>玖陣王國</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>擊敗王</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>獨家暗語</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>展翅遨游</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>骰子國王</span><b>1</b></li><li data-months="0,0,1,0,0,0,0,0,0,0,0,0"><span>骷髏王</span><b>1</b></li><li data-months="0,0,0,1,0,0,0,0,0,0,0,0"><span>給我香蕉</span><b>1</b></li><li data-months="0,0,0,1,0,0,0,0,0,0,0,0"><span>情書</span><b>1</b></li><li data-months="0,0,0,1,0,0,0,0,0,0,0,0"><span>力爭上游</span><b>1</b></li><li data-months="0,0,0,1,0,0,0,0,0,0,0,0"><span>消失的主角</span><b>1</b></li><li data-months="0,0,0,1,0,0,0,0,0,0,0,0"><span>黑岩鎮BLACK ROCK CITY</span><b>1</b></li><li data-months="0,0,0,1,0,0,0,0,0,0,0,0"><span>蔬菜股票</span><b>1</b></li><li data-months="0,0,0,1,0,0,0,0,0,0,0,0"><span>魔手成規</span><b>1</b></li><li data-months="0,0,0,1,0,0,0,0,0,0,0,0"><span>小吃大胃王2</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>永恆幽谷</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>蟲蟲燒烤派對</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>搶菜高手</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>小動物大作戰2-刺探，生產與背叛</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>大富翁滿漢全席</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>蟲蟲派對</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>天合小隊亂流擴充</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>七不思議</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>情書賈霸的宮殿</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>GODS MOVE</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>傳說的碎片</span><b>1</b></li><li data-months="0,0,0,0,1,0,0,0,0,0,0,0"><span>聖石之路</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>翻轉船長</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>賽馬大亨</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>璀璨寶石</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>卡斯卡迪亞之旅</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>蘇格拉底斯拉(中文版含2擴)</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>妖怪七重奏</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>知音難尋</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>KEYFORGE</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>侍魂卡牌</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>駱駝大賽卡牌版</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>特工00狗</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>我的好貨</span><b>1</b></li><li data-months="0,0,0,0,0,1,0,0,0,0,0,0"><span>九格恐慌</span><b>1</b></li><li data-months="0,0,0,0,0,0,1,0,0,0,0,0"><span>殭屍塔3D</span><b>1</b></li><li data-months="0,0,0,0,0,0,1,0,0,0,0,0"><span>骰子鎮DICE TOWN</span><b>1</b></li><li data-months="0,0,0,0,0,0,1,0,0,0,0,0"><span>郎中闖江湖兒童版</span><b>1</b></li><li data-months="0,0,0,0,0,0,1,0,0,0,0,0"><span>仙境幽谷2重奏</span><b>1</b></li><li data-months="0,0,0,0,0,0,1,0,0,0,0,0"><span>黑貓傑克</span><b>1</b></li><li data-months="0,0,0,0,0,0,1,0,0,0,0,0"><span>字字轉機</span><b>1</b></li><li data-months="0,0,0,0,0,0,1,0,0,0,0,0"><span>絕望的情書</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,1,0,0,0,0"><span>動物消消樂</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,1,0,0,0,0"><span>璃光</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>樸宿桌迷藏</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>部件獸</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>侍魂曉</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>海盜骰</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>FLIP7捲土重來</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>運動骰籃球</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>羊駝羊駝</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>上流社會</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>運轉潮汐</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>心智蠕蟲</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>火星骰</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>雷射喵喵</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>西遊釋厄傳</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>首飛在天</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>森生不息</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,1,0,0,0"><span>神探緝凶</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,0,1,0,0"><span>神探緝凶2</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,0,1,0,0"><span>發明宅的怪奇傑作</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,0,0,0,1"><span>12魔骰</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,0,0,0,1"><span>神域守衛戰</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,0,0,0,1"><span>FLIP6</span><b>1</b></li><li data-months="0,0,0,0,0,0,0,0,0,0,0,1"><span>數字騎士團</span><b>1</b></li></ul></details>
+  </section>
+
+  <section id="first-plays" aria-labelledby="first-heading">
+    <div class="section-head"><p class="kicker">新遊戲初體驗</p><h2 id="first-heading">有些遊戲，一開盒就想再玩</h2><p>比對檔內截至 2025 年底的紀錄，2026 年有 45 個原始名稱第一次出現。包含新版、擴充和自創作品。玩家的初玩可能早於檔內首見。</p></div>
+    <details class="panel catalog"><summary>每月首見筆記與 45 個遊戲名稱</summary><div class="first-bars"><div><b>5</b><span>1月</span></div><div><b>1</b><span>2月</span></div><div><b>5</b><span>3月</span></div><div><b>3</b><span>4月</span></div><div><b>5</b><span>5月</span></div><div><b>9</b><span>6月</span></div><div><b>2</b><span>7月</span></div><div><b>5</b><span>8月</span></div><div><b>6</b><span>9月</span></div><div><b>0</b><span>10月</span></div><div><b>0</b><span>11月</span></div><div><b>4</b><span>12月*</span></div></div><p class="caption">依遊戲名稱首次出現在 2026 年紀錄的月份歸類。6 月 9 個最多。* 12 月僅統計至 3 日。</p><ul class="first-list"><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5236">怕怕呦</a><time datetime="2026-01-08">01/08</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5237">火鍋大富翁</a><time datetime="2026-01-08">01/08</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5233">AI科技大富翁</a><time datetime="2026-01-22">01/22</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5234">驚爆倫敦秘密任務</a><time datetime="2026-01-22">01/22</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5235">奇妙藏館</a><time datetime="2026-01-23">01/23</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5240">掌中回憶</a><time datetime="2026-02-27">02/27</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5242">淺灘魚悔</a><time datetime="2026-03-03">03/03</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5244">神探瞎了狗</a><time datetime="2026-03-03">03/03</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5249">DICE OF FURY骰子怒火</a><time datetime="2026-03-05">03/05</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L7930">嘎嘎作響</a><time datetime="2026-03-10">03/10</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8486">鏈趣猜猜樂旅行篇</a><time datetime="2026-03-28">03/28</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8769">香蕉保衛戰</a><time datetime="2026-04-16">04/16</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8771">魔手成規</a><time datetime="2026-04-16">04/16</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8868">炸彈剋星Q</a><time datetime="2026-04-30">04/30</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9157">阿納克探險隊擴充</a><time datetime="2026-05-14">05/14</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9193">大富翁滿漢全席</a><time datetime="2026-05-21">05/21</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9195">天合小隊亂流擴充</a><time datetime="2026-05-23">05/23</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9254">阿納克領袖擴充</a><time datetime="2026-05-25">05/25</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9258">GODS MOVE</a><time datetime="2026-05-28">05/28</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9288">火熱連勝</a><time datetime="2026-06-03">06/03</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9292">街角特務</a><time datetime="2026-06-04">06/04</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9297">雙打鬥士</a><time datetime="2026-06-05">06/05</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9298">玩具戰爭</a><time datetime="2026-06-05">06/05</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9345">王冠之心精靈王國</a><time datetime="2026-06-06">06/06</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9723">特工00狗</a><time datetime="2026-06-16">06/16</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9783">鰻載而歸</a><time datetime="2026-06-19">06/19</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9784">熱果朝天</a><time datetime="2026-06-19">06/19</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10054">膽小勿入</a><time datetime="2026-06-26">06/26</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10085">仙境幽谷2重奏</a><time datetime="2026-07-14">07/14</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10089">暗影特工</a><time datetime="2026-07-16">07/16</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10104">詩情畫意</a><time datetime="2026-08-07">08/07</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10109">塗鴉神諭</a><time datetime="2026-08-09">08/09</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10116">橫豎</a><time datetime="2026-08-18">08/18</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10117">璃光</a><time datetime="2026-08-18">08/18</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10121">奧秘小隊</a><time datetime="2026-08-20">08/20</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10141">樸宿桌迷藏</a><time datetime="2026-09-02">09/02</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10150">海盜骰</a><time datetime="2026-09-08">09/08</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10154">史蒂芬殭屍骰</a><time datetime="2026-09-09">09/09</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10155">FLIP7捲土重來</a><time datetime="2026-09-09">09/09</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10152">運動骰籃球</a><time datetime="2026-09-11">09/11</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10163">羊駝羊駝</a><time datetime="2026-09-14">09/14</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10242">12魔骰</a><time datetime="2026-12-02">12/02</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10250">神域守衛戰</a><time datetime="2026-12-02">12/02</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10252">FLIP6</a><time datetime="2026-12-03">12/03</time></li><li><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10253">數字騎士團</a><time datetime="2026-12-03">12/03</time></li></ul></details>
+    <div class="stories"><article class="panel story"><span class="kicker">01/22 · 四人</span><h3>驚爆倫敦秘密任務</h3><p>開場摸不清局勢，連玩四局才抓到節奏。引爆陣營先贏兩局，後來也有一場解除陣營接連翻中關鍵牌，很快就順利解除危機。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5234">紀錄 #927</a></article><article class="panel story"><span class="kicker">04/16 · 四人</span><h3>香蕉保衛戰</h3><p>四人一玩就是十幾局。有人前八局都沒贏，等到終於贏了一局，反倒是他想繼續玩。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8769">紀錄 #1941</a></article><article class="panel story"><span class="kicker">06/04 · 雙人</span><h3>街角特務</h3><p>釐清前進遇到對手是抓人、後退遇到對手會被抓之後，兩人試玩兩場簡單模式，光靠一明一暗兩張牌就能互相猜心思。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9292">紀錄 #2485</a></article><article class="panel story"><span class="kicker">07/14 · 雙人</span><h3>仙境幽谷2重奏</h3><p>到貨近一個月才開盒。紀錄者覺得抽牌、打牌、放工人三選一的流程俐落，同桌玩家卻仍卡在理解牌面功能。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10085">紀錄 #3280</a></article></div>
+  </section>
+
+  <section class="poetry" id="design" aria-labelledby="design-heading">
+    <div class="section-head"><p class="kicker">自創桌遊測試</p><h2 id="design-heading">《詩情畫意》從猜字玩到猜整句</h2><p>從擲骰選字，到把整句詩畫出來，再測試搶答介面和實體玩法。新版把 9/03 校正為第 11 次，並補上第 22 至 24 次的測試。<a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10156">紀錄 #3351</a></p></div>
+    <div class="poetry-summary"><div><strong>25 筆紀錄</strong><span>8 月 9 · 9 月 10 · 10 月 4 · 11 月 1 · 12 月 1</span></div><div><strong>第 25 次測試</strong><span>12 月 2 日原作者標註的序號</span></div></div>
+    <ol class="timeline"><li><div class="kicker">08/07–13</div><div><h3>從滅火器到一整句詩</h3><p>首測玩了一場、五首詩。有人要畫「滅」，畫出的滅火器卻被猜成手搖飲。後來改試畫整句，猜出對應詩句，再把正確詩句重組成詩。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10104">紀錄 #3299</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10113">紀錄 #3306</a></div></li><li><div class="kicker">08/27–28</div><div><h3>同一幅圖可以讓多人猜</h3><p>四人局若把已猜過的圖排除，最後一人可能沒有題目。測試提出讓多人猜同一張圖，並由答對者分分數。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10133">紀錄 #3328</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10131">紀錄 #3326</a></div></li><li><div class="kicker">09/01–25</div><div><h3>把提示做得更公平，並考慮題目分級</h3><p>猜單字時，只看圖很難猜中，有口頭提示又容易答對。第 11 次試玩提出依程度分級，後來的試玩也觀察到兩位同桌玩家的投入程度不同。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10136">紀錄 #3331</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10156">紀錄 #3351</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10225">紀錄 #3422</a></div></li><li><div class="kicker">10/02–04</div><div><h3>電子版試做更公平的搶答流程</h3><p>第 21 次測試提出等待與轉向設計，並規劃先顯示作答者，以免其他人誤觸。第 22 次加入按鈕水位動畫、限制開場的旋轉按鈕；第 23 次由作者單人測試落後玩家提前作答等機制。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10232">紀錄 #3429</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10254">紀錄 #3451</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10255">紀錄 #3452</a></div></li><li><div class="kicker">11/27</div><div><h3>實體版走進校內閱讀節培訓</h3><p>第 24 次測試由作者與三位一年級新生實際開桌，作為校內閱讀節培訓的一環。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10256">紀錄 #3453</a></div></li><li><div class="kicker">12/02</div><div><h3>三人猜中同一幅圖，都沒得分</h3><p>第 25 次試玩，有人畫了一個開門的人，三人都猜到「僧敲月下門」。當天也整理了額外加分輪，由低分玩家先猜沒人猜中的畫。</p><a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10249">紀錄 #3448</a></div></li></ol>
+  </section>
+
+  <section id="methods" aria-labelledby="methods-heading">
+    <div class="section-head"><p class="kicker">資料口徑與查核</p><h2 id="methods-heading">一筆紀錄可以包含幾場？</h2><p>本頁以日期欄位計入 2026 年的原始資料物件，榜單與篩選使用遊戲原名。資料涵蓋 199 個日期，91 筆缺少可用心得，因此無法可靠加總全年完成對局。</p></div>
+    <div class="audit-grid">
+      <article class="panel"><h3>一筆可以是五場，也可以是未完局</h3><p>6/04《MAKE10》一筆寫了五場。3/30《骷髏王》約六輪就中止。8/07《詩情畫意》一場試了五首詩。<a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9293">紀錄 #2486</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8591">紀錄 #1754</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10104">紀錄 #3299</a></p></article>
+      <article class="panel"><h3>異名與不同版本</h3><p>統一字元格式、大小寫、空白與標點後，2026 年標題沒有可直接合併的異名。《那那》和後來改版的《回憶三重奏》有關，2026 年只有前者兩筆。《王冠之心》與《王冠之心精靈王國》各列 10 筆及 6 筆，系列合看 16 筆。《炸彈剋星Q》與《驚爆倫敦》保留不同版本名稱。<a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8993">紀錄 #2170</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10186">紀錄 #3383</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8868">紀錄 #2045</a></p></article>
+      <article class="panel"><h3>重複與重疊</h3><p>沒有完全相同的資料物件，ID 2149 的兩筆是不同遊戲。<a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8971">大搜查</a>／<a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8972">房地產拍賣</a>。 同日同名共有 20 組、40 筆；《王城鑄骰》有同一組人接著開第二場的例子。<a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10187">紀錄 #3384</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L10188">紀錄 #3385</a></p><p>《狼人真言》和《漫威宇宙大亂鬥》各有可辨認的敘事重疊。《馬戲團》《太公望》《冠軍挑戰賽沙灘盃》《維京怒火》有同日、同名、同名單且一筆空白的情況，暫保留兩筆。<a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9316">紀錄 #2510</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9340">紀錄 #2515</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8158">紀錄 #1316</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8470">紀錄 #1631</a></p><p class="caption">待核對紀錄 <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L5267">紀錄 #960</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L9426">紀錄 #2608</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8445">紀錄 #1606</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8543">紀錄 #1704</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8770">紀錄 #1942</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8781">紀錄 #1956</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8862">紀錄 #2039</a> <a class="source" href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js#L8864">紀錄 #2041</a></p></article>
+      <article class="panel"><h3>版本與截止日</h3><p>統計與試玩引用固定在 GitHub 提交 <code>93352a5</code>。此頁內建該版統計，發布時只需上傳這份 HTML。12 月採截至 3 日的累計。</p><p><a href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js">查看 GitHub 原始資料</a></p></article>
+    </div>
+  </section>
+
+  <footer><span>2026 年度桌遊回顧 · 資料截至 12/03</span><a href="https://github.com/tanjchao/BOARDgamedata/blob/93352a5f90562c647c17a1ba7a410534b12866b3/gameData.js">BOARDgamedata 原始資料</a><a href="#top">回到頁首 ↑</a></footer>
+</main>
+<script>
+(() => {
+  const monthSelect = document.querySelector('#month-select');
+  const monthButtons = [...document.querySelectorAll('.month')];
+  const ranking = document.querySelector('#ranking');
+  const annualRanking = [...ranking.children];
+  const gameList = document.querySelector('#games');
+  const gameRows = [...gameList.children].map(node => ({
+    node,
+    name: node.querySelector('span').textContent,
+    count: node.querySelector('b'),
+    months: node.dataset.months.split(',').map(Number)
+  }));
+  const query = document.querySelector('#game-query');
+  const normalize = text => text.normalize('NFKC').toLocaleLowerCase('zh-TW').trim();
+  let activeMonth = 0;
+  const monthLabel = () => activeMonth ? activeMonth + ' 月' : '全年截至 12/03';
+  const countFor = row => activeMonth ? row.months[activeMonth - 1] : row.months.reduce((sum, count) => sum + count, 0);
+
+  function matchingGames(applyQuery) {
+    const search = applyQuery ? normalize(query.value) : '';
+    return gameRows.map(row => ({ ...row, value: countFor(row) }))
+      .filter(row => row.value && normalize(row.name).includes(search))
+      .sort((a, b) => b.value - a.value);
+  }
+
+  function updateCatalog() {
+    const matches = matchingGames(true);
+    for (const row of gameRows) row.node.hidden = true;
+    for (const { node, count, value } of matches) {
+      count.textContent = value;
+      node.hidden = false;
+      gameList.append(node);
+    }
+    document.querySelector('#games-status').textContent = matches.length
+      ? monthLabel() + '，顯示 ' + matches.length + ' 個名稱。'
+      : '這個範圍找不到符合的遊戲名稱。';
+  }
+
+  function renderMonthlyRanking(rows) {
+    const top = rows.filter((row, index) => index < 10 || row.value === rows[9].value);
+    let lastValue;
+    let lastRank;
+    ranking.replaceChildren(...top.map((row, index) => {
+      if (lastValue !== row.value) lastRank = index + 1;
+      lastValue = row.value;
+      const item = document.createElement('li');
+      item.className = 'rank-row';
+      const position = document.createElement('span');
+      position.className = 'rank-pos';
+      position.textContent = lastRank;
+      const title = document.createElement('span');
+      title.textContent = row.name;
+      const track = document.createElement('div');
+      track.className = 'track';
+      track.setAttribute('aria-hidden', 'true');
+      const fill = document.createElement('i');
+      fill.style.setProperty('--width', (100 * row.value / top[0].value) + '%');
+      track.append(fill);
+      const count = document.createElement('b');
+      count.className = 'number';
+      count.textContent = row.value;
+      item.append(position, title, track, count);
+      return item;
+    }));
+  }
+
+  function chooseMonth(month) {
+    activeMonth = month;
+    monthSelect.value = month;
+    monthButtons.forEach(button => button.setAttribute('aria-pressed', String(Number(button.value) === month)));
+    document.querySelector('#rank-heading').textContent = (month ? monthLabel() : '全年') + '熱門遊戲';
+    const totals = matchingGames(false);
+    if (month) renderMonthlyRanking(totals);
+    else ranking.replaceChildren(...annualRanking);
+    const total = totals.reduce((sum, row) => sum + row.value, 0);
+    document.querySelector('#month-insight').textContent =
+      monthLabel() + '，共 ' + total + ' 筆紀錄、' + totals.length + ' 個名稱。' + (month === 12 ? '僅統計至 12 月 3 日。' : '');
+    updateCatalog();
+  }
+
+  monthButtons.forEach(button => button.addEventListener('click', () => {
+    const month = Number(button.value);
+    chooseMonth(activeMonth === month ? 0 : month);
+  }));
+  monthSelect.addEventListener('change', () => chooseMonth(Number(monthSelect.value)));
+  query.addEventListener('input', updateCatalog);
+  document.querySelectorAll('[data-js]').forEach(control => control.hidden = false);
+})();
+</script>
+</body>
+</html>
