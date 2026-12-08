@@ -8515,7 +8515,6 @@ constgameData = [
 { "id": 1676, "date": "2021/12/16", "name": "神機妙算", "players": ["阿秉", "阿壬", "我", "阿錩", "阿豪"], "purchase": "", "price": 0, "content": "" },
 { "id": 1677, "images": ["1677/1.jpg"], "name": "神機妙算", "date": "2022/02/11", "players": ["我", "阿秉", "阿錩", "阿駿", "阿峰", "阿壬"], "content": "", "purchase": "", "price": 0 },
 { "id": 1678, "images": ["1678/1.jpg"], "name": "神機妙算", "date": "2023/12/19", "players": ["我", "阿丞", "阿振", "阿佳", "阿旂"], "content": "", "purchase": "", "price": 0 },
-{"id":1679,"images":["1679/1.jpg"],"name":"這款桌遊THE GAME","date":"2023/11/19","players":["我","老婆"],"content":"剩下 11 張牌。","purchase":"","price":0},
 {"id":1680,"name":"這款桌遊THE GAME","date":"2023/11/20","players":["我","老婆"],"content":"挑戰多次，分別剩下 15 張、26 張、14 張。<br>最後一場剩下 6 張，挑戰成功！","purchase":"","price":0},
 {"id":1681,"name":"這款桌遊THE GAME","date":"2023/11/21","players":["我","阿秉","小婕","阿宥"],"content":"剩下 5 張牌。","purchase":"","price":0},
 {"id":1682,"name":"這款桌遊THE GAME","date":"2023/12/29","players":["我","阿宗","阿振"],"content":"第一場：剩下 42 張 (94→25)。","purchase":"","price":0},
