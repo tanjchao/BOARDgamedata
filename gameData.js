@@ -8357,7 +8357,6 @@ constgameData = [
   { "id": 1516, "date": "2022/12/11", "name": "展翅翱翔", "players": ["我", "老婆"], "purchase": "", "price": 0, "content": "", "images": ["1516/1.jpg"], "blogKeyword": "展翅翱翔" },
   { "id": 1517, "date": "2022/12/18", "name": "展翅翱翔", "players": ["我", "老婆", "妹妹"], "purchase": "", "price": 0, "content": "", "images": ["1517/1.jpg"], "blogKeyword": "展翅翱翔" },
   { "id": 1518, "date": "2023/01/02", "name": "展翅翱翔", "players": ["我", "老婆"], "purchase": "", "price": 0, "content": "亞洲雙人對決!", "images": ["1518/1.jpg"], "blogKeyword": "展翅翱翔" },
-  { "id": 1519, "date": "2023/06/03", "name": "展翅翱翔", "players": ["我", "老婆"], "purchase": "", "price": 0, "content": "第 100 場達成!!", "images": ["1519/1.jpg"], "blogKeyword": "展翅翱翔" },
   { "id": 1520, "date": "2023/06/04", "name": "展翅翱翔", "players": ["我", "老婆"], "purchase": "", "price": 0, "content": "", "images": ["1520/1.jpg"], "blogKeyword": "展翅翱翔" },
   { "id": 1521, "date": "2023/06/11", "name": "展翅翱翔", "players": ["我", "老婆"], "purchase": "", "price": 0, "content": "", "images": ["1521/1.jpg"], "blogKeyword": "展翅翱翔" },
   { "id": 1522, "date": "2023/06/18", "name": "展翅翱翔", "players": ["我", "老婆"], "purchase": "", "price": 0, "content": "", "images": ["1522/1.jpg"], "blogKeyword": "展翅翱翔" },
