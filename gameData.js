@@ -10207,5 +10207,9 @@ constgameData = [
 {"id": 3455, "name": "米諾骰", "date": "2026/12/10", "players": ["我", "阿偉", "小亮", "小婷", "阿崇"], "content": "", "purchase": "", "price": 0},
 {"id": 3456, "name": "召喚黑貓", "date": "2026/12/10", "players": ["我", "阿偉", "小亮", "小婷", "阿崇"], "content": "", "purchase": "", "price": 0},
 {"id": 3457, "name": "骷髏牌", "date": "2026/12/10", "players": ["我", "阿偉", "小亮", "小婷", "阿崇"], "content": "", "purchase": "", "price": 0},
-{"id": 3458, "name": "字字轉機", "date": "2026/12/10", "players": ["我", "阿偉", "小亮", "小婷", "阿崇"], "content": "", "purchase": "", "price": 0}
+{"id": 3458, "name": "字字轉機", "date": "2026/12/10", "players": ["我", "阿偉", "小亮", "小婷", "阿崇"], "content": "", "purchase": "", "price": 0},
+  {"id": 3459, "name": "今晚吃雞", "date": "2026/12/09", "players": ["我", "阿錡", "阿堯", "阿鑫", "阿堃", "小芳"], "content": "", "purchase": "2026/12/4二林金玉堂", "price": 0},
+{"id": 3460, "name": "神域守衛戰", "date": "2026/12/09", "players": ["我", "阿錡", "阿堯", "阿鑫", "阿堃", "小芳"], "content": "", "purchase": "", "price": 0},
+{"id": 3461, "name": "傻傻玩", "date": "2026/12/09", "players": ["我", "阿錡", "阿堯", "阿鑫", "阿堃", "小芳"], "content": "", "purchase": "", "price": 0},
+{"id": 3462, "name": "極簡三國", "date": "2026/12/09", "players": ["我", "阿崇"], "content": "", "purchase": "", "price": 0}
 ];
