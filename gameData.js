@@ -10211,5 +10211,11 @@ constgameData = [
   {"id": 3459, "name": "今晚吃雞", "date": "2026/12/09", "players": ["我", "阿錡", "阿堯", "阿鑫", "阿堃", "小芳"], "content": "這跟之前玩的一個蔬菜調整價格的東西又是換皮之作，以後這個系列都要知道她的調性了", "purchase": "2026/12/4二林金玉堂", "price": 0},
 {"id": 3460, "name": "神域守衛戰", "date": "2026/12/09", "players": ["我", "阿錡", "阿堯", "阿鑫", "阿堃", "小芳"], "content": "", "purchase": "", "price": 0},
 {"id": 3461, "name": "傻傻玩", "date": "2026/12/09", "players": ["我", "阿錡", "阿堯", "阿鑫", "阿堃", "小芳"], "content": "", "purchase": "", "price": 0},
-{"id": 3462, "name": "極簡三國", "date": "2026/12/09", "players": ["我", "阿崇"], "content": "", "purchase": "", "price": 0}
+{"id": 3462, "name": "極簡三國", "date": "2026/12/09", "players": ["我", "阿崇"], "content": "", "purchase": "", "price": 0},
+  {"id": 3463, "name": "十分機靈", "date": "2026/12/11", "players": ["我", "阿堃", "小芳", "阿耀", "阿堯"], "content": "", "purchase": "", "price": 0},
+{"id": 3464, "name": "召喚黑貓", "date": "2026/12/14", "players": ["阿堯", "阿堃", "阿錡", "阿耀"], "content": "", "purchase": "", "price": 0},
+{"id": 3465, "name": "米諾骰", "date": "2026/12/17", "players": ["我", "阿偉", "小亮", "小婷"], "content": "", "purchase": "", "price": 0},
+{"id": 3466, "name": "出包魔法師", "date": "2026/12/17", "players": ["我", "阿偉", "小亮", "小婷"], "content": "", "purchase": "", "price": 0},
+{"id": 3467, "name": "吹笛魔手", "date": "2026/12/17", "players": ["我", "阿偉", "小亮", "小婷"], "content": "", "purchase": "", "price": 0},
+{"id": 3468, "name": "五塔疊疊樂", "date": "2026/12/17", "players": ["我", "阿偉", "小亮", "小婷"], "content": "", "purchase": "", "price": 0}
 ];
