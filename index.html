@@ -150,8 +150,8 @@ footer{margin-top:70px;padding:23px 0 32px;border-top:1px solid var(--border);fo
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-</head>
-<body>
+<script src="review/assets/live-recap.js?v=2" defer></script></head>
+<body data-live-recap="root" data-recap-year="2026">
 <header><div class="wrap">
   <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">●</span> BOARDgamedata</a>
   <nav aria-label="回顧導覽"><a href="#trend">每月趨勢</a><a href="#popularity">遊戲排行</a><a href="#first-plays">新遊戲</a><a href="#design">自創試玩</a><a href="#methods">資料查核</a><a href="review/">歷年總覽</a></nav>
@@ -162,7 +162,7 @@ footer{margin-top:70px;padding:23px 0 32px;border-top:1px solid var(--border);fo
       <p class="kicker">年度遊玩紀錄</p>
       <h1><span>2026</span>桌遊回顧</h1>
       <p><time datetime="2026-01-01">1 月 1 日</time>至<time datetime="2026-12-26"> 12 月 26 日</time>。從猜一首歌，到把一整句詩畫上桌。</p>
-    </div>
+    <p id="live-recap-status" role="status">目前顯示隨頁附帶的回顧版本。</p></div>
     <div class="art" aria-hidden="true"><div class="orbit"></div><div class="playcard card-one">♪</div><div class="playcard card-two">詩</div><div class="die"><i></i><i></i><i></i><i></i><i></i></div></div>
   </div>
   <div class="metrics">
@@ -215,95 +215,5 @@ footer{margin-top:70px;padding:23px 0 32px;border-top:1px solid var(--border);fo
 
   <footer><span>2026 年度桌遊回顧 · 資料截至 12/26</span><a href="https://github.com/tanjchao/BOARDgamedata/blob/90341668d536855f6459850b0a56c00dfc4d9d4a/gameData.js">BOARDgamedata 原始資料</a><a href="review/">歷年總覽</a><a href="#top">回到頁首 ↑</a></footer>
 </main>
-<script>
-(() => {
-  const monthSelect = document.querySelector('#month-select');
-  const monthButtons = [...document.querySelectorAll('.month')];
-  const ranking = document.querySelector('#ranking');
-  const annualRanking = [...ranking.children];
-  const gameList = document.querySelector('#games');
-  const gameRows = [...gameList.children].map(node => ({
-    node,
-    name: node.querySelector('span').textContent,
-    count: node.querySelector('b'),
-    months: node.dataset.months.split(',').map(Number)
-  }));
-  const query = document.querySelector('#game-query');
-  const normalize = text => text.normalize('NFKC').toLocaleLowerCase('zh-TW').trim();
-  let activeMonth = 0;
-  const monthLabel = () => activeMonth ? activeMonth + ' 月' : '全年截至 12/26';
-  const countFor = row => activeMonth ? row.months[activeMonth - 1] : row.months.reduce((sum, count) => sum + count, 0);
-
-  function matchingGames(applyQuery) {
-    const search = applyQuery ? normalize(query.value) : '';
-    return gameRows.map(row => ({ ...row, value: countFor(row) }))
-      .filter(row => row.value && normalize(row.name).includes(search))
-      .sort((a, b) => b.value - a.value);
-  }
-
-  function updateCatalog() {
-    const matches = matchingGames(true);
-    for (const row of gameRows) row.node.hidden = true;
-    for (const { node, count, value } of matches) {
-      count.textContent = value;
-      node.hidden = false;
-      gameList.append(node);
-    }
-    document.querySelector('#games-status').textContent = matches.length
-      ? monthLabel() + '，顯示 ' + matches.length + ' 個名稱。'
-      : '這個範圍找不到符合的遊戲名稱。';
-  }
-
-  function renderMonthlyRanking(rows) {
-    const top = rows.filter((row, index) => index < 10 || row.value === rows[9].value);
-    let lastValue;
-    let lastRank;
-    ranking.replaceChildren(...top.map((row, index) => {
-      if (lastValue !== row.value) lastRank = index + 1;
-      lastValue = row.value;
-      const item = document.createElement('li');
-      item.className = 'rank-row';
-      const position = document.createElement('span');
-      position.className = 'rank-pos';
-      position.textContent = lastRank;
-      const title = document.createElement('span');
-      title.textContent = row.name;
-      const track = document.createElement('div');
-      track.className = 'track';
-      track.setAttribute('aria-hidden', 'true');
-      const fill = document.createElement('i');
-      fill.style.setProperty('--width', (100 * row.value / top[0].value) + '%');
-      track.append(fill);
-      const count = document.createElement('b');
-      count.className = 'number';
-      count.textContent = row.value;
-      item.append(position, title, track, count);
-      return item;
-    }));
-  }
-
-  function chooseMonth(month) {
-    activeMonth = month;
-    monthSelect.value = month;
-    monthButtons.forEach(button => button.setAttribute('aria-pressed', String(Number(button.value) === month)));
-    document.querySelector('#rank-heading').textContent = (month ? monthLabel() : '全年') + '熱門遊戲';
-    const totals = matchingGames(false);
-    if (month) renderMonthlyRanking(totals);
-    else ranking.replaceChildren(...annualRanking);
-    const total = totals.reduce((sum, row) => sum + row.value, 0);
-    document.querySelector('#month-insight').textContent =
-      monthLabel() + '，共 ' + total + ' 筆紀錄、' + totals.length + ' 個名稱。' + (month === 12 ? '統計至 12 月 26 日。' : '');
-    updateCatalog();
-  }
-
-  monthButtons.forEach(button => button.addEventListener('click', () => {
-    const month = Number(button.value);
-    chooseMonth(activeMonth === month ? 0 : month);
-  }));
-  monthSelect.addEventListener('change', () => chooseMonth(Number(monthSelect.value)));
-  query.addEventListener('input', updateCatalog);
-  document.querySelectorAll('[data-js]').forEach(control => control.hidden = false);
-})();
-</script>
 </body>
 </html>

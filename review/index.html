@@ -8,15 +8,18 @@
 <title>歷年桌遊回顧｜BOARDgamedata</title>
 <link rel="stylesheet" href="assets/annual.css">
 
-</head>
-<body>
+<script src="assets/live-recap.js?v=2" defer></script><style>
+.year-chart{grid-template-columns:repeat(var(--year-count, 12), minmax(24px, 1fr));overflow-x:auto}
+.year-chart .month:focus-visible{outline-offset:-2px}
+</style></head>
+<body data-live-recap="archive">
 <header><div class="wrap">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">●</span> BOARDgamedata</a>
 <nav aria-label="回顧導覽"><a href="#comparison">跨年比較</a><a href="#years">各年回顧</a><a href="../">2026 回顧</a></nav>
 </div></header>
 <main class="wrap" id="top">
 <div class="hero archive-hero">
-  <div class="hero-copy"><p class="kicker">2015–2026 桌遊紀錄</p><h1>歷年桌遊回顧</h1><p>從旅館的骰聲到線上開桌，再到《詩情畫意》的試玩。挑一年，看看那一年桌上發生了什麼。</p><p class="archive-jump"><a href="#years">瀏覽各年回顧 ↓</a></p></div>
+  <div class="hero-copy"><p class="kicker">2015–2026 桌遊紀錄</p><h1>歷年桌遊回顧</h1><p>從旅館的骰聲到線上開桌，再到《詩情畫意》的試玩。挑一年，看看那一年桌上發生了什麼。</p><p class="archive-jump"><a href="#years">瀏覽各年回顧 ↓</a></p><p id="live-recap-status" role="status">目前顯示隨頁附帶的回顧版本。</p></div>
   <div class="art" aria-hidden="true"><div class="orbit"></div><div class="playcard card-one">♪</div><div class="playcard card-two">年</div><div class="die"><i></i><i></i><i></i><i></i><i></i></div></div>
 </div>
 <div class="metrics">
