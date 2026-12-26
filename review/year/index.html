@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="依 GitHub 上的原始遊玩紀錄，自動產生年度桌遊回顧。">
+<meta name="theme-color" content="#f7f3e8">
+<title>年度桌遊回顧｜BOARDgamedata</title>
+<link rel="stylesheet" href="../assets/annual.css">
+<script src="../assets/live-recap.js?v=2" defer></script></head>
+<body data-live-recap="future">
+<header><div class="wrap">
+<a class="brand" href="../"><span class="brand-mark" aria-hidden="true">●</span> BOARDgamedata</a>
+<nav aria-label="回顧導覽"><a href="../">歷年總覽</a><a href="#trend">每月趨勢</a><a href="#popularity">遊戲排行</a><a href="#first-plays">新遊戲</a><a href="#methods">資料查核</a></nav>
+</div></header>
+<main class="wrap" id="top">
+<div class="year-path"><a href="../">← 歷年總覽</a><span id="live-year-path">自動生成回顧</span><a href="../../">2026 回顧</a></div>
+<div class="hero year-hero">
+  <div class="hero-copy">
+    <p class="kicker">年度遊玩紀錄</p>
+    <h1>年度桌遊回顧</h1><p id="live-year-intro">讀取此年的原始遊玩紀錄。</p>
+  <p id="live-recap-status" role="status">正在讀取原始資料…</p></div>
+  <div class="art" aria-hidden="true"><div class="orbit"></div><div class="playcard card-one">♪</div><div class="playcard card-two">玩</div><div class="die"><i></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+<div class="metrics" hidden="">
+  <div class="metric"><strong>–</strong><span>原始紀錄筆數</span></div>
+  <div class="metric"><strong>–</strong><span>不同原始名稱</span></div>
+  <div class="metric"><strong>–</strong><span>可定位的不同日期</span></div>
+</div>
+
+<section id="trend" aria-labelledby="trend-heading" hidden="">
+  <div class="section-head"><p class="kicker">每月遊玩趨勢</p><h2 id="trend-heading">每月遊玩趨勢</h2><p>依原始日期欄位統計。</p></div>
+  <figure class="panel month-panel">
+    <div class="toolbar"><span class="unit">原始紀錄／筆</span><div data-js hidden><label for="month-select" class="unit">月份</label> <select class="control" id="month-select"><option value="0">全年</option><option value="1">1 月</option><option value="2">2 月</option><option value="3">3 月</option><option value="4">4 月</option><option value="5">5 月</option><option value="6">6 月</option><option value="7">7 月</option><option value="8">8 月</option><option value="9">9 月</option><option value="10">10 月</option><option value="11">11 月</option><option value="12">12 月</option></select></div></div>
+    <div class="month-chart"><button type="button" class="month " data-month value="1" aria-label="1 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">1月</span></button><button type="button" class="month " data-month value="2" aria-label="2 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">2月</span></button><button type="button" class="month peak" data-month value="3" aria-label="3 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">3月</span></button><button type="button" class="month " data-month value="4" aria-label="4 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">4月</span></button><button type="button" class="month " data-month value="5" aria-label="5 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">5月</span></button><button type="button" class="month " data-month value="6" aria-label="6 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">6月</span></button><button type="button" class="month " data-month value="7" aria-label="7 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">7月</span></button><button type="button" class="month " data-month value="8" aria-label="8 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">8月</span></button><button type="button" class="month " data-month value="9" aria-label="9 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">9月</span></button><button type="button" class="month " data-month value="10" aria-label="10 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">10月</span></button><button type="button" class="month " data-month value="11" aria-label="11 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">11月</span></button><button type="button" class="month " data-month value="12" aria-label="12 月" aria-pressed="false" disabled><span class="month-area"><span class="month-bar" style="--height:0%"><b>–</b></span></span><span class="month-name">12月</span></button></div>
+    <figcaption class="caption">依原始日期欄位歸月。跨日但仍在同月的紀錄計一筆。</figcaption>
+    <p class="insight" id="month-insight" role="status"></p>
+  </figure>
+</section>
+
+<section id="popularity" aria-labelledby="popularity-heading" hidden="">
+  <div class="section-head"><p class="kicker">熱門遊戲與常見人數</p><h2 id="popularity-heading">這一年常玩什麼？</h2><p></p></div>
+  <div class="charts">
+    <figure class="panel"><h3 id="rank-heading">全年熱門遊戲</h3><figcaption class="caption" id="rank-note">列出至少兩筆的前十名，含並列。其餘可在完整清單查找。</figcaption><ol class="data-list" id="ranking" aria-labelledby="rank-heading"></ol></figure>
+    <figure class="panel"><h3>全年可按名單計數的人數</h3><figcaption class="caption">清除空白後，按可辨識的 <code>players</code> 名單項目數計算。代稱、觀戰與換人仍可能造成誤差。</figcaption><ul class="data-list"></ul><p class="caption people-note"></p></figure>
+  </div>
+  <details class="panel catalog" id="catalog"><summary>查看全部遊戲名稱</summary>
+    <div class="search-row" data-js hidden><label for="game-query">搜尋原始遊戲名稱<input id="game-query" type="search"></label></div>
+    <p class="caption" id="games-status" role="status"></p>
+    <ul class="catalog-results" id="games"></ul>
+  </details>
+</section>
+
+<section id="first-plays" aria-labelledby="first-heading" hidden="">
+  <div class="section-head"><p class="kicker">新遊戲初體驗</p><h2 id="first-heading">這一年等待開盒的遊戲</h2><p></p></div>
+  <details class="panel catalog"><summary>查看首見遊戲</summary>
+    <div class="first-bars " aria-label="每月首次出現的原始名稱"><div class=""><b>–</b><span>1月</span></div><div class=""><b>–</b><span>2月</span></div><div class=""><b>–</b><span>3月</span></div><div class=""><b>–</b><span>4月</span></div><div class=""><b>–</b><span>5月</span></div><div class=""><b>–</b><span>6月</span></div><div class=""><b>–</b><span>7月</span></div><div class=""><b>–</b><span>8月</span></div><div class=""><b>–</b><span>9月</span></div><div class=""><b>–</b><span>10月</span></div><div class=""><b>–</b><span>11月</span></div><div class=""><b>–</b><span>12月</span></div></div>
+    <ul class="first-list"></ul>
+  </details>
+</section>
+
+<section id="methods" aria-labelledby="methods-heading" hidden="">
+  <div class="section-head"><p class="kicker">紀錄口徑與資料查核</p><h2 id="methods-heading">從紀錄辨認對局</h2><p></p></div>
+  <details class="panel catalog"><summary>查看同日同名查核清單</summary>
+    <p class="caption">此清單只比較可辨認的完整日期及相同原始標題。不同劇本或前後兩場均可能符合條件。</p>
+    <ul class="same-day"></ul>
+  </details>
+</section>
+<footer><span>年度桌遊回顧</span><a href="https://github.com/tanjchao/BOARDgamedata/blob/main/gameData.js">GitHub 原始資料</a><a href="#top">回到頁首 ↑</a></footer>
+</main>
+</body>
+</html>
